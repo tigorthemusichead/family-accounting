@@ -1,0 +1,9 @@
+auth:
+  root_admin_email: ${AUTH.ROOT_ADMIN_EMAIL}
+  root_admin_password: ${AUTH.ROOT_ADMIN_PASSWORD}
+  jwt_secret: ${AUTH.JWT_SECRET}
+  jwt_ttl_hours: 24
+  jwt_issuer: "family_budget_app"
+
+server:
+  port: 8080
